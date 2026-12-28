@@ -1,6 +1,6 @@
 # Cozy Block Builds — destination post map (first 10)
 
-Blog: https://ravanacraftmc.github.io/cozy-block-builds/
+Blog: https://ghxstbuilds.github.io/cozy-block-builds/
 Affiliate tag: stolenvalor0e-20 · Disclosure on every post that carries Amazon links.
 NO layer-by-layer build guides or fake block-count schematics (Christopher, 2026-12-28). Roundups + resources only.
 
