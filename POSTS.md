@@ -19,3 +19,8 @@ QUEUED (write in this order):
 8. Minecraft Bedroom Ideas: sets, bedding & lights we actually like — merch roundup (rotate categories; new ASINs only after brand-photo verification per the standing merch rules).
 9. 9 Cozy Minecraft Interiors: kitchens, libraries & nooks — roundup.
 10. Winter Cabin Minecraft Builds: 11 Snowy Ideas — seasonal roundup.
+6. 10 Minecraft Treehouse Ideas, From Starter to Grand — posts/minecraft-treehouse-ideas.html — Dec 28 late-afternoon roundup (trending treehouses) with real screenshot (treehouse-oak.jpg, Photo: Picmasa). Build pins from Batch 56 route here.
+7. Winter Cabin Minecraft Builds: 11 Snowy Ideas — posts/winter-cabin-minecraft-builds.html — Dec 28 late-afternoon seasonal roundup with real screenshot (winter-cabin.jpg, Photo: PC Gamer). Build pins from Batch 56 route here.
+8. Family Game Night, Minecraft Style: UNO + the Official Cookbook — posts/minecraft-game-night-kitchen.html — Dec 28 late-afternoon merch post; affiliate: UNO Minecraft FPD61 (B074RCV4HQ), Gather, Cook, Eat! Cookbook (1647228263). Merch pins from Batch 56 route here.
+9. 12 Minecraft Barn Ideas for a Cozy Survival Farm — posts/minecraft-barn-ideas.html — Dec 29 late-morning roundup (trending barn builds, Dec 26 roundups) with real screenshot (barn-farm.jpg, Photo: YouTube build showcase). Build pins from Batch 57 route here.
+10. Minecraft Bedroom Ideas: Bedding That Does the Decorating — posts/minecraft-bedroom-ideas-bedding-lego.html — Dec 29 merch post; affiliate: Jay Franco Minecraft 5-Piece Twin Bedding Set (B084ZXPQYG), LEGO 21272 Woodland Mansion Fighting Ring (B0DJ1BGVQY). Merch pins from Batch 57 route here.
